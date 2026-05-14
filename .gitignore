@@ -1,0 +1,38 @@
+# ── Data (never commit patient data) ──────────────────────────────────────────
+processed/
+
+# ── Model checkpoints (too large; loaded from outside) ────────────────────────
+**/*.pth
+**/*.pt
+**/*.ckpt
+
+# ── Viewer-local state ────────────────────────────────────────────────────────
+notes.json
+scripts/viewer_app_backup.py
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Claude Code internal ──────────────────────────────────────────────────────
+.claude/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
